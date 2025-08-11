@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Anjali</title>
+    <style>
+        body {
+            text-align: center;
+            background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+            font-family: 'Segoe UI', sans-serif;
+            color: white;
+            margin: 0;
+            overflow-x: hidden;
+        }
+        h1 {
+            font-size: 3em;
+            margin-top: 20px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+        }
+        p {
+            font-size: 1.2em;
+            max-width: 600px;
+            margin: auto;
+        }
+        .gallery {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 20px;
+        }
+        .gallery img {
+            width: 250px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+        .message {
+            display: none;
+            margin-top: 20px;
+            font-size: 1.5em;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 15px;
+            border-radius: 10px;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+    </style>
+</head>
+<body>
+    <h1>🎉 Happy Birthday Anjali 🎉</h1>
+    <p>On this special day, I just want to say you are truly amazing, beautiful inside and out, and deserve all the love and happiness in the world ❤️</p>
+    
+    <div class="gallery">
+        <img src="IMG_20250530_022139_450.jpg" alt="Anjali Pic 1" onclick="showMessage()">
+        <img src="IMG_20250529_143714.jpg" alt="Anjali Pic 2" onclick="showMessage()">
+        <img src="Snapchat-113208472.jpg" alt="Anjali Pic 3" onclick="showMessage()">
+    </div>
+ 
+    <div class="message" id="loveMessage">
+        💖 You make the world a better place just by being in it. Wishing you endless joy, laughter, and love today and always! 💖
+    </div>
+ 
+    <script>
+        function showMessage() {
+            const message = document.getElementById('loveMessage');
+message.style.display = 'block';
+        }
+    </script>
+</body>
+</html>
